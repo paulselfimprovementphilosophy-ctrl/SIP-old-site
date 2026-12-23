@@ -43,3 +43,11 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 /* Phone menu: plain symbols in place of the lost icon font */
 .sc_layouts_menu_mobile_button_burger a::before { content: "\2630" !important; font: 26px/1 Arial, sans-serif !important; color: #0d1126; }
 .sc_layouts_menu_mobile_button_burger .sc_layouts_item_icon::before { content: none !important; }
+
+/* The shop is not part of this archive, so hide its cart counter */
+.elementor-widget-trx_sc_layouts_cart, .sc_layouts_cart { display: none !important; }
+
+/* Standard symbols where the lost icon font left empty boxes */
+.sldr-btn::after, .link_icon::before { content: "\2192" !important; font-family: Arial, sans-serif !important; }
+.open_child_menu::before { content: "\25BE" !important; font-family: Arial, sans-serif !important; }
+.menu_button_close_icon::before, .adp-popup-close::before { content: "\00D7" !important; font-family: Arial, sans-serif !important; }
