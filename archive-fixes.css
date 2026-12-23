@@ -107,3 +107,5 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 @media (min-width: 1025px) { .sc_layouts_menu_dir_horizontal .sc_layouts_menu_nav { white-space: nowrap; } }
 .lane-legal span { line-height: 1.6; }
 .lane-legal { margin-bottom: 14px !important; }
+/* Keep the header menu beside the logo */
+@media (min-width: 1025px) { .elementor-element-01f4c6e > .elementor-widget-wrap { flex-wrap: nowrap; } .elementor-element-01f4c6e .elementor-element-9e62605 { flex-shrink: 0; } }
