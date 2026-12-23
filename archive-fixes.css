@@ -74,3 +74,36 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 #pricing .sc_price_item_link { display: block; width: 100%; box-sizing: border-box; padding-left: 12px !important; padding-right: 12px !important; text-align: center !important; background: #1b4b9b !important; border-color: #1b4b9b !important; color: #fff !important; }
 #pricing .sc_price_item_link::before, #pricing .sc_price_item_link::after { display: none !important; }
 #pricing .sc_price_item_link:hover, #pricing .sc_price_item_link:focus { background: #0d1126 !important; }
+
+/* Therapy and coaching: two separate lanes */
+.lane { box-sizing: border-box; max-width: 1100px; margin: 0 auto; padding: 0 20px 70px; }
+.lane-sec { margin: 0 0 56px; scroll-margin-top: 30px; }
+.lane h2 { margin: 0 0 18px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+.lane h3 { margin: 0 0 8px; font-size: 24px; }
+.lane p { max-width: 720px; margin: 0 0 14px; }
+.lane a:not(.consult-btn) { color: #1b4b9b; text-decoration: underline; }
+.lane-tag { display: inline-block; margin: 0 0 14px; padding: 5px 12px; background: #e3e9f8; color: #1b4b9b; font-weight: 700; font-size: 14px; }
+.lane-trust { font-weight: 700; }
+.lane-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.lane-list li { margin: 0; padding: 20px; background: #fff; border: 1px solid #d9deee; }
+.lane-cols, .lane-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.lane-table { overflow-x: auto; }
+.lane-table table { width: 100%; border-collapse: collapse; background: #fff; }
+.lane-table th, .lane-table td { padding: 14px 16px; border: 1px solid #d9deee; text-align: left; vertical-align: top; background: #fff; color: #0d1126; }
+.lane-table thead th { background: #0d1126; color: #fff; }
+.lane details { padding: 16px 0; border-bottom: 1px solid #d9deee; }
+.lane summary { cursor: pointer; font-weight: 700; color: #0d1126; }
+.lane details p { margin: 10px 0 0; }
+.lane-crisis { margin-top: 24px !important; padding: 16px 18px; border: 1px solid #1b4b9b; background: #fff; }
+.lane-panel, .lane-card { padding: 34px; background: #fff; border: 1px solid #d9deee; }
+.lane-home { padding-top: 30px; padding-bottom: 50px; }
+.lane-card { display: flex; flex-direction: column; align-items: flex-start; }
+.lane-card h2 { font-size: 34px; }
+.lane-card .consult-btn { width: 100%; margin-top: auto; }
+.lane-more { margin: 22px auto 0 !important; text-align: center; }
+.lane-second { margin-top: 36px; padding-top: 30px; border-top: 1px solid #d9deee; }
+.lane-legal { max-width: 620px; font-size: 13px; line-height: 1.5; }
+@media (max-width: 767px) { .lane-list, .lane-cols, .lane-cards { grid-template-columns: 1fr; } .lane-panel, .lane-card { padding: 24px; } .lane-table th, .lane-table td { padding: 10px; font-size: 14px; } }
+@media (min-width: 1025px) { .sc_layouts_menu_dir_horizontal .sc_layouts_menu_nav { white-space: nowrap; } }
+.lane-legal span { line-height: 1.6; }
+.lane-legal { margin-bottom: 14px !important; }
