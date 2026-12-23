@@ -1,0 +1,45 @@
+/* Added for this archive. A few of the old WordPress scripts, styles and icon
+   fonts could not be recovered; these rules stand in for them. */
+
+/* Sections that waited for an entrance animation */
+.elementor-invisible { visibility: visible !important; opacity: 1 !important; }
+
+/* Service cards: a two-column grid instead of the missing slider styles */
+.sc_services_slider .slider_container { height: auto !important; overflow: visible !important; }
+.sc_services_slider .swiper-wrapper {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  height: auto !important;
+  transform: none !important;
+}
+.sc_services_slider .swiper-slide { width: auto !important; height: auto !important; margin: 0 !important; }
+.sc_services_slider .sc_services_item { display: block !important; width: 100% !important; }
+@media (max-width: 767px) {
+  .sc_services_slider .swiper-wrapper { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Header menu and its drop-down */
+.sc_layouts_menu,
+.sc_layouts_menu .sc_layouts_menu_nav,
+.sc_layouts_menu .sc_layouts_menu_nav > li { visibility: visible !important; opacity: 1 !important; }
+.sc_layouts_menu { overflow: visible !important; }
+.sc_layouts_menu .sc_layouts_menu_nav > li { position: relative; }
+.sc_layouts_menu .sc_layouts_menu_nav > li > ul { display: none; }
+.sc_layouts_menu .sc_layouts_menu_nav > li:hover > ul,
+.sc_layouts_menu .sc_layouts_menu_nav > li:focus-within > ul {
+  display: block !important; visibility: visible !important; opacity: 1 !important; z-index: 1000;
+}
+.sc_layouts_menu .sc_layouts_menu_nav > li > ul li { visibility: visible !important; }
+
+/* Icons whose font files are gone would show as empty boxes */
+[class^="icon-"]::before, [class*=" icon-"]::before,
+[class^="icon-"]::after, [class*=" icon-"]::after,
+[class*="trx_addons_icon-"]::before { content: none !important; }
+
+/* Keep form fields inside their panel */
+form input, form textarea { box-sizing: border-box !important; max-width: 100% !important; }
+
+/* Phone menu: plain symbols in place of the lost icon font */
+.sc_layouts_menu_mobile_button_burger a::before { content: "\2630" !important; font: 26px/1 Arial, sans-serif !important; color: #0d1126; }
+.sc_layouts_menu_mobile_button_burger .sc_layouts_item_icon::before { content: none !important; }
