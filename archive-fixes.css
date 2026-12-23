@@ -54,3 +54,11 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 
 /* Always show the words Read More on the service cards */
 .sc_services_item_more_link .link_text { visibility: visible !important; opacity: 1 !important; width: auto !important; max-width: none !important; text-indent: 0 !important; margin-right: 8px !important; }
+
+/* Consultation panel: replaces the WordPress contact form, which cannot send here */
+.consult { scroll-margin-top: 80px; }
+.consult h3 { margin: 0 0 14px; }
+.consult-btn { display: block; box-sizing: border-box; max-width: 340px; margin: 18px 0 0; padding: 17px 24px; text-align: center; font-weight: 700; border: 2px solid #1b4b9b; background: #1b4b9b; color: #fff !important; }
+.consult-btn-alt { background: transparent; color: #1b4b9b !important; }
+.consult-btn:hover, .consult-btn:focus { background: #0d1126; border-color: #0d1126; color: #fff !important; }
+.consult-note { margin-top: 20px; overflow-wrap: anywhere; }
