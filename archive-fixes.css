@@ -156,6 +156,19 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 .footer-crisis a { text-decoration: underline; }
 
 /* Bio on the About Us page */
-.bio { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 70px; }
+.bio { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; align-items: start; padding-top: 70px; }
 .bio img { display: block; width: 100%; height: auto; }
+@media (min-width: 768px) { .bio img { order: 2; } }
 @media (max-width: 767px) { .bio { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 40px 30px 50px; } .bio img { max-width: 220px; margin: 0 auto; } }
+
+/* Home page banner: replaces the old animated slider, which never appeared */
+.hero { box-sizing: border-box; position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 48px; align-items: center; max-width: 1100px; margin: 0 auto; padding: 170px 20px 60px; }
+.hero .hero-title { margin: 0 0 30px; font-size: clamp(42px, 6.4vw, 88px); line-height: 1.05; font-weight: 200; }
+.hero .hero-title strong { font-weight: 500; }
+.hero img { display: block; width: 100%; height: auto; }
+@media (max-width: 767px) { .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 120px 20px 40px; } .hero img { max-width: 260px; margin: 0 auto; } }
+
+/* About Us: photo and closing invitation */
+.about-photo { display: block; width: 100%; height: auto; }
+@media (max-width: 767px) { .about-photo { margin-bottom: 24px; } }
+.elementor .elementor-element.elementor-element-2a9c83cf > .about-next { margin: 0; padding: 40px 15px; }
