@@ -6,4 +6,4 @@ Open `index.html` to browse. The first commit holds the pages exactly as saved (
 
 Images, styles and scripts in `wp-content/` and `wp-includes/` were recovered from the Internet Archive (web.archive.org). The home page portrait is the copy used on the new site. `archive-fixes.css` stands in for a few files that could not be recovered.
 
-Not recovered: 11 pictures on the inner pages (hidden instead of shown as broken; put a file at its original path to restore it) and the original icons. The shop, search and contact forms need WordPress and do not work here.
+Not recovered: 11 pictures on the inner pages (hidden instead of shown as broken; put a file at its original path to restore it) and the original icons. The shop and search need WordPress and do not work here; the contact forms were replaced with Call and Email buttons.
