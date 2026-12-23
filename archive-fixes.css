@@ -51,3 +51,6 @@ form input, form textarea { box-sizing: border-box !important; max-width: 100% !
 .sldr-btn::after, .link_icon::before { content: "\2192" !important; font-family: Arial, sans-serif !important; }
 .open_child_menu::before { content: "\25BE" !important; font-family: Arial, sans-serif !important; }
 .menu_button_close_icon::before, .adp-popup-close::before { content: "\00D7" !important; font-family: Arial, sans-serif !important; }
+
+/* Always show the words Read More on the service cards */
+.sc_services_item_more_link .link_text { visibility: visible !important; opacity: 1 !important; width: auto !important; max-width: none !important; text-indent: 0 !important; margin-right: 8px !important; }
